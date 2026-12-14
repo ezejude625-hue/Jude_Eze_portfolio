@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!DOCTYPE html>
 <html lang="en">
 
@@ -289,4 +290,297 @@
     <script src="website.js"></script>
 </body>
 
+=======
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <!-- favicon -->
+    <link rel="shortcut icon" href="images/web-google-logo.png" type="img/x-icon">
+
+    <!--aos animation-->
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+    <!--font awesome icons link-->
+    <script src="https://kit.fontawesome.com/e71321a315.js" crossorigin="anonymous"></script>
+    <!--bootstrap animation-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!--swiper js-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
+    <!--google fonts plugin-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Play:wght@400;700&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap" rel="stylesheet">
+    <!-- CSS stylesheet -->
+    <link rel="stylesheet" href="website.css">
+</head>
+
+<body id="body">
+
+    <!-- loader inside -->
+    <div class="loading" id="loader">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+
+    <!-- header part -->
+    <header class="header">
+        <nav>
+            <h2 class="one">Eze Jude</h2>
+
+            <button class="nav__button" id="menuBtn">
+                <div class="icon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </button>
+
+            <ul class="navigation" id="navMenu">
+                <li><a href="#von">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- top write-up -->
+    <section class="von" id="von" data-aos="fade-up">
+        <figure class="img__container">
+            <img src="images/photo5.png" alt="Jude Eze &hyphen; FullStack Dev" class="img" width="300" height="300">
+        </figure>
+
+        <div class="container">
+            <h1>Hello I'm <span>Jude Eze</span></h1>
+            <h2 class="typing">A Web Developer</h2>
+            <p>I'm a Zealous Web Developer specializing in building and designing user-friendly websites. I enjoy
+                turning ideas into reality through codes and constantly explore new tools to improve perfomance design.
+                I focus on clean website and smooth functionality. My goal is to build websites that don't just work,
+                they feel great to use.</p>
+            <a href="#projects" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <!-- project section -->
+    <section id="projects" class="project-section" data-aos="fade-up">
+        <div class="container">
+            <h2 class="underline">Projects</h2>
+            <p class="sub">Projects I've worked on</p>
+
+            <div class="swiper projects">
+                <div class="swiper-wrapper">
+
+                    <div class="project-card swiper-slide">
+                        <figure class="project-image"><img src="images/calculator.jpeg" alt="Project Image"
+                                style="width: 100%; height: 240px;"></figure>
+                        <div class="project-slide">
+                            <h3>Project One</h3>
+                            <p>A modern approach to siimple, everyday calculations.</p>
+                            <a href="/projects/Calc3c.html">View Project</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card swiper-slide">
+                        <figure class="project-image"><img src="images/landingpage.jpeg" alt="Project Image"
+                                style="width: 100%; height: 240px;"></figure>
+                        <div class="project-slide">
+                            <h3>Project Two</h3>
+                            <p>A simple, modern landing page presented with clarity and purpose.</p>
+                            <a href="/projects/Landing2.html">View Project</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card swiper-slide">
+                        <figure class="project-image"><img src="images/github.jpeg" alt="Project Image"
+                                style="width: 100%; height: 240px;"></figure>
+                        <div class="project-slide">
+                            <h3>Project Three</h3>
+                            <p>Documentation covering setup, usage, and core features of GitHub.</p>
+                            <a href="/projects/github.html">View Project</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card swiper-slide">
+                        <figure class="project-image"><img src="images/password.jpeg" alt="Project Image"
+                                style="width: 100%; height: 240px;"></figure>
+                        <div class="project-slide">
+                            <h3>Project Four</h3>
+                            <p>A closer look at how secure passwords are created to make your account safer.</p>
+                            <a href="/projects/Password.html">View Project</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card swiper-slide">
+                        <figure class="project-image"><img src="images/todo.jpeg" alt="Project Image"
+                                style="width: 100%; height: 240px;"></figure>
+                        <div class="project-slide">
+                            <h3>Project Five</h3>
+                            <p>Exploring a simple approach to managing your day with clarity</p>
+                            <a href="/projects/To-do-list.html">View Project</a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Navigation buttons -->
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+
+                <!-- Pagination -->
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- skill section -->
+    <section id="skills" class="skill section" data-aos="fade-up">
+        <div class="container">
+            <h2 class="underline">Skills</h2>
+            <p class="sub">My core skills and expertise</p>
+            <div class="skill-list" data-aos="fade-out">
+                <figure class="skill" data-aos="fade-out" data-aos-delay="5000">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5">
+                    <figcaption>HTML</figcaption>
+                </figure>
+                <figure class="skill" data-aos="fade-out">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3">
+                    <figcaption>CSS</figcaption>
+                </figure>
+                <figure class="skill" data-aos="fade-out">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+                        alt="JavaScript">
+                    <figcaption>JavaScript</figcaption>
+                </figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- form section -->
+    <section class="contact-area" data-aos="fade-up" id="contact">
+        <div class="container">
+            <div class="contact-holder">
+                <h2 class="underline">Contact Form</h2>
+                <p class="sub">Have something in mind? Drop a message, I'd love to hear from you.</p>
+                <div class="contact-container" id="contact-section">
+                    <form class="contact-form" id="contactForm" data-aos="slide-left">
+                        <div class="form-group">
+                            <!-- Full Name -->
+                            <input type="text" id="fullname" name="fullname" placeholder="Full Name" required>
+                            <label class="form-label">Full Name</label>
+                        </div>
+
+                        <div class="form-group">
+                            <!-- Email Address -->
+                            <input type="email" id="email" name="email address" placeholder="E-mail Address" required>
+                            <label class="form-label">E-mail Address</label>
+                        </div>
+
+                        <div class="form-group">
+                            <!-- Phone Number -->
+                            <input type="tel" id="phone" name="phone" placeholder="phone Number" required>
+                            <label class="form-label">Phone Number</label>
+                        </div>
+
+                        <div class="form-group">
+                            <!-- message -->
+                            <textarea name="message" id="message" placeholder="Enter message" required></textarea>
+                            <label class="form-label">Enter Message</label>
+                        </div>
+
+                        <!-- Submit section -->
+                        <button id="submit" type="submit" class="button" value="Send"><i
+                                class="fa-solid fa-paper-plane"></i> Send</button>
+                        <!-- success message -->
+                        <div class="success-message" id="successMessage">Thank you! Your message has been sent.</div>
+                    </form>
+                    <!-- contact section -->
+                    <div class="contact-info" data-aos="slide-right">
+                        <h2 class="underline">Or reach me via:</h2>
+                        <div class="contactm">
+
+                            <div class="cbtni">
+                                <div class="cicon">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div class="ctext">
+                                    <h4>Phone</h4>
+                                    <p><a href="tel:+2349040485625">+2349040485625</a></p>
+                                </div>
+                            </div>
+
+                            <div class="cbtni">
+                                <div class="cicon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="ctext">
+                                    <h4>E-mail</h4>
+                                    <p><a href="mailto:ezejude625@gmail.com" target="_blank">ezejude625@gmail.com</a>
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="cbtni">
+                                <div class="cicon">
+                                    <i class="fa-brands fa-whatsapp"></i>
+                                </div>
+                                <div class="ctext">
+                                    <h4>Whatsapp</h4>
+                                    <p><a href="https://wa.me/+2349040485625" target="_blank">Jude Eze</a></p>
+                                </div>
+                            </div>
+
+                            <div class="cbtni">
+                                <div class="cicon">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div class="ctext">
+                                    <h4>Location</h4>
+                                    <p>Enugu, Nigeria</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scroll-to-top button -->
+    <button id="scrollTopBtn" title="Go to top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- footer section -->
+    <footer class="footer">
+        <div class="container">
+            <p>&COPY; 2025 Eze Jude. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <!--swiper js-->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!--bootstrap-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <!--aos animation-->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <!-- JS script -->
+    <script src="website.js"></script>
+</body>
+
+>>>>>>> 4d38a3e9f14e3d12c8735d6696f34abdd4559918
 </html>
